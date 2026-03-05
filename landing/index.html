@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Queryx — agent-native search API. Pay per query in USDC via x402. No accounts, no subscriptions. 5x cheaper than Perplexity." />
+  <meta property="og:title" content="Queryx — Search the web. Pay per query. No accounts." />
+  <meta property="og:description" content="The search API built for agents. Native x402 payments on Base. 5–14x cheaper than Perplexity." />
+  <meta property="og:type" content="website" />
+  <title>Queryx — Agent-Native Search API</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="#" class="logo" aria-label="Queryx home">
+        <span class="logo-mark">Q</span>
+        <span class="logo-text">queryx</span>
+      </a>
+      <ul class="nav-links" role="list">
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#quickstart">Quick Start</a></li>
+        <li><a href="#how-it-works">How It Works</a></li>
+        <li>
+          <a href="https://github.com/langoustine69/queryx" class="nav-cta" target="_blank" rel="noopener noreferrer">
+            GitHub
+          </a>
+        </li>
+      </ul>
+      <button class="nav-hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <a href="#pricing">Pricing</a>
+      <a href="#quickstart">Quick Start</a>
+      <a href="#how-it-works">How It Works</a>
+      <a href="https://github.com/langoustine69/queryx" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </div>
+  </nav>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-headline">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container">
+        <div class="badge animate-fade-up" style="--delay:0s">
+          <span class="badge-dot"></span>
+          Live on Base Mainnet · x402 Native
+        </div>
+        <h1 id="hero-headline" class="hero-headline animate-fade-up" style="--delay:0.08s">
+          Search the web.<br />Pay per query.<br /><span class="accent">No accounts.</span>
+        </h1>
+        <p class="hero-sub animate-fade-up" style="--delay:0.16s">
+          The search API built for agents. Native x402 micropayments on Base — no API keys,
+          no subscriptions, no friction. <strong>5–14× cheaper</strong> than Perplexity.
+        </p>
+        <div class="hero-ctas animate-fade-up" style="--delay:0.24s">
+          <a href="#quickstart" class="btn btn-primary">
+            Try it →
+          </a>
+          <a href="#pricing" class="btn btn-ghost">
+            View Pricing
+          </a>
+        </div>
+        <div class="hero-meta animate-fade-up" style="--delay:0.32s">
+          <span class="meta-pill">$0.001 / query</span>
+          <span class="meta-pill">USDC on Base</span>
+          <span class="meta-pill">Structured JSON</span>
+          <span class="meta-pill">No rate limits</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section class="section" id="pricing" aria-labelledby="pricing-title">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="pricing-title" class="section-title">Simple, honest pricing</h2>
+          <p class="section-sub">Pay only for what you use. No monthly plans. Settle in USDC via x402.</p>
+        </div>
+
+        <div class="pricing-grid">
+          <!-- Card 1 -->
+          <div class="pricing-card animate-slide-up" style="--delay:0s">
+            <div class="card-endpoint">/v1/search</div>
+            <div class="card-price">
+              <span class="price-amount">$0.001</span>
+              <span class="price-unit">/ query</span>
+            </div>
+            <p class="card-desc">General web search with AI synthesis. Covers news, docs, sites — delivered as clean JSON.</p>
+            <ul class="card-features">
+              <li>✓ Web + AI synthesis</li>
+              <li>✓ Structured JSON output</li>
+              <li>✓ No account required</li>
+            </ul>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="pricing-card animate-slide-up" style="--delay:0.07s">
+            <div class="card-endpoint">/v1/search/news</div>
+            <div class="card-price">
+              <span class="price-amount">$0.001</span>
+              <span class="price-unit">/ query</span>
+            </div>
+            <p class="card-desc">News-focused search sorted by recency. Ideal for market data, events, and real-time signals.</p>
+            <ul class="card-features">
+              <li>✓ News-focused results</li>
+              <li>✓ Sorted by recency</li>
+              <li>✓ Source attribution</li>
+            </ul>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="pricing-card pricing-card--featured animate-slide-up" style="--delay:0.14s">
+            <div class="card-badge">Deep Research</div>
+            <div class="card-endpoint">/v1/search/deep</div>
+            <div class="card-price">
+              <span class="price-amount">$0.005</span>
+              <span class="price-unit">/ query</span>
+            </div>
+            <p class="card-desc">Multi-source deep research. Cross-references multiple queries for comprehensive agent reasoning.</p>
+            <ul class="card-features">
+              <li>✓ Multi-source research</li>
+              <li>✓ Deeper AI synthesis</li>
+              <li>✓ Complex query support</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Competitor comparison -->
+        <div class="competitor-comparison animate-fade-up" style="--delay:0.2s">
+          <h3 class="compare-title">How we compare</h3>
+          <div class="compare-table-wrap">
+            <table class="compare-table" role="table" aria-label="Price comparison">
+              <thead>
+                <tr>
+                  <th scope="col">Provider</th>
+                  <th scope="col">Price / query</th>
+                  <th scope="col">x402 native</th>
+                  <th scope="col">No account</th>
+                  <th scope="col">Agent JSON</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="row-queryx">
+                  <td><strong>Queryx</strong> <span class="you-badge">you</span></td>
+                  <td class="price-green"><strong>$0.001–0.005</strong></td>
+                  <td class="check">✅</td>
+                  <td class="check">✅</td>
+                  <td class="check">✅</td>
+                </tr>
+                <tr class="row-competitor">
+                  <td>Perplexity</td>
+                  <td class="price-red">$0.005–0.014</td>
+                  <td class="cross">❌</td>
+                  <td class="cross">❌</td>
+                  <td class="cross">❌</td>
+                </tr>
+                <tr class="row-competitor">
+                  <td>Tavily</td>
+                  <td class="price-red">$0.004</td>
+                  <td class="cross">❌</td>
+                  <td class="cross">❌</td>
+                  <td>✅</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="compare-note">Queryx is <strong>5–14× cheaper</strong> than Perplexity with native x402 payments — no API key provisioning, no billing portals.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUICK START -->
+    <section class="section section--alt" id="quickstart" aria-labelledby="quickstart-title">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="quickstart-title" class="section-title">Quick start</h2>
+          <p class="section-sub">One curl call. No setup. Your agent is searching in seconds.</p>
+        </div>
+
+        <div class="code-block-wrap animate-fade-up" style="--delay:0s">
+          <div class="code-header">
+            <div class="code-dots" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+            <span class="code-label">bash</span>
+            <button class="copy-btn" data-target="curl-code" aria-label="Copy curl command">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy
+            </button>
+          </div>
+          <pre class="code-block" id="curl-code" role="region" aria-label="Curl example"><code><span class="tok-comment"># Single search — pays $0.001 in USDC via x402</span>
+<span class="tok-cmd">curl</span> <span class="tok-flag">-H</span> <span class="tok-str">"PAYMENT-SIGNATURE: &lt;x402-sig&gt;"</span> \
+     <span class="tok-str">"https://queryx.run/v1/search?q=Fed+rate+decision+2026"</span>
+
+<span class="tok-comment"># Deep research — pays $0.005</span>
+<span class="tok-cmd">curl</span> <span class="tok-flag">-X</span> POST <span class="tok-flag">-H</span> <span class="tok-str">"PAYMENT-SIGNATURE: &lt;x402-sig&gt;"</span> \
+     <span class="tok-flag">-H</span> <span class="tok-str">"Content-Type: application/json"</span> \
+     <span class="tok-flag">-d</span> <span class="tok-str">'{"q":"Fed rate decision impact on tech stocks"}'</span> \
+     <span class="tok-str">"https://queryx.run/v1/search/deep"</span></code></pre>
+        </div>
+
+        <!-- Collapsible JSON response -->
+        <details class="response-details animate-fade-up" style="--delay:0.1s">
+          <summary class="response-summary">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+            View example JSON response
+          </summary>
+          <div class="code-block-wrap code-block-wrap--response">
+            <div class="code-header">
+              <div class="code-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="code-label">json</span>
+              <button class="copy-btn" data-target="json-code" aria-label="Copy JSON response">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                Copy
+              </button>
+            </div>
+            <pre class="code-block" id="json-code" role="region" aria-label="JSON response example"><code><span class="tok-brace">{</span>
+  <span class="tok-key">"query"</span>: <span class="tok-str">"Fed rate decision 2026"</span>,
+  <span class="tok-key">"synthesis"</span>: <span class="tok-str">"The Federal Reserve held rates at 4.25–4.5% in its March 2026 meeting, citing persistent inflation above the 2% target..."</span>,
+  <span class="tok-key">"sources"</span>: <span class="tok-brace">[</span>
+    <span class="tok-brace">{</span>
+      <span class="tok-key">"title"</span>: <span class="tok-str">"Fed holds rates steady, signals two cuts later in 2026"</span>,
+      <span class="tok-key">"url"</span>: <span class="tok-str">"https://reuters.com/..."</span>,
+      <span class="tok-key">"published"</span>: <span class="tok-str">"2026-03-19T14:00:00Z"</span>,
+      <span class="tok-key">"snippet"</span>: <span class="tok-str">"The FOMC voted unanimously to keep the benchmark rate..."</span>
+    <span class="tok-brace">}</span>
+  <span class="tok-brace">]</span>,
+  <span class="tok-key">"cost_usd"</span>: <span class="tok-num">0.001</span>,
+  <span class="tok-key">"latency_ms"</span>: <span class="tok-num">312</span>,
+  <span class="tok-key">"model"</span>: <span class="tok-str">"gpt-4o-mini"</span>
+<span class="tok-brace">}</span></code></pre>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="section" id="how-it-works" aria-labelledby="how-title">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="how-title" class="section-title">How it works</h2>
+          <p class="section-sub">Three steps. No accounts, no billing portals, no rate-limit negotiations.</p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step animate-slide-up" style="--delay:0s">
+            <div class="step-icon" aria-hidden="true">🔍</div>
+            <div class="step-num">01</div>
+            <h3 class="step-title">Agent sends query</h3>
+            <p class="step-desc">
+              Your agent constructs a search request and attaches an x402 payment signature.
+              No API key provisioning, no account creation.
+            </p>
+          </div>
+
+          <div class="step-connector" aria-hidden="true">
+            <svg viewBox="0 0 40 8" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 4h36m0 0-4-3m4 3-4 3" stroke="#6366F1" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+
+          <div class="step animate-slide-up" style="--delay:0.1s">
+            <div class="step-icon" aria-hidden="true">⚡</div>
+            <div class="step-num">02</div>
+            <h3 class="step-title">x402 payment verified on Base</h3>
+            <p class="step-desc">
+              Queryx verifies the micropayment on Base Mainnet in milliseconds via the
+              <a href="https://github.com/daydreamsai/lucid-agents" target="_blank" rel="noopener noreferrer">Lucid Agents SDK</a>.
+              $0.001 USDC settles atomically.
+            </p>
+          </div>
+
+          <div class="step-connector" aria-hidden="true">
+            <svg viewBox="0 0 40 8" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 4h36m0 0-4-3m4 3-4 3" stroke="#6366F1" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+
+          <div class="step animate-slide-up" style="--delay:0.2s">
+            <div class="step-icon" aria-hidden="true">📦</div>
+            <div class="step-num">03</div>
+            <h3 class="step-title">Structured JSON returned</h3>
+            <p class="step-desc">
+              Receive a clean, agent-ready JSON payload: synthesized answer, source URLs,
+              publication timestamps, and cost metadata. Ready to reason on.
+            </p>
+          </div>
+        </div>
+
+        <div class="stack-callout animate-fade-up" style="--delay:0.3s">
+          <p class="stack-label">Powered by</p>
+          <div class="stack-pills">
+            <span class="stack-pill">Lucid Agents SDK</span>
+            <span class="stack-pill">Brave Search API</span>
+            <span class="stack-pill">GPT-4o-mini</span>
+            <span class="stack-pill">Base Mainnet</span>
+            <span class="stack-pill">Railway</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA BAND -->
+    <section class="cta-band" aria-label="Call to action">
+      <div class="container">
+        <div class="cta-content animate-fade-up" style="--delay:0s">
+          <h2 class="cta-title">Start searching for $0.001</h2>
+          <p class="cta-sub">No sign-up. No monthly bill. Just queries.</p>
+          <div class="hero-ctas">
+            <a href="#quickstart" class="btn btn-primary">Quick Start →</a>
+            <a href="https://github.com/langoustine69/queryx" class="btn btn-ghost" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-inner">
+        <a href="#" class="logo footer-logo" aria-label="Queryx home">
+          <span class="logo-mark">Q</span>
+          <span class="logo-text">queryx</span>
+        </a>
+        <p class="footer-copy">
+          Built by
+          <a href="https://github.com/langoustine69" target="_blank" rel="noopener noreferrer">@langoustine69</a>
+          · MIT License
+        </p>
+        <div class="footer-links">
+          <a href="https://github.com/langoustine69/queryx" target="_blank" rel="noopener noreferrer" aria-label="GitHub repository">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
